@@ -280,7 +280,7 @@ footer{padding-block:24px 48px;color:var(--muted);font-size:.8125rem}
 <div class="wrap">
   <section id="telecharger" class="final" aria-labelledby="t-dl">
     <h2 id="t-dl">Votre prochain scan<br>commence ici.</h2>
-    <p>BYASA 1.1 expérimentale · Android 8.0 et versions ultérieures · APK 124 Mo</p>
+    <p>BYASA 1.1 expérimentale · Android 8.0 et versions ultérieures · APK 57 Mo</p>
     <div class="gate"></div>
     <p id="aide" hidden>Après le téléchargement, ouvrez le fichier. Android peut vous demander d’autoriser l’installation depuis votre navigateur. Acceptez seulement si le fichier vient de cette page, puis retirez l’autorisation.</p>
     <noscript><p>Activez JavaScript pour vérifier la compatibilité de votre appareil.</p></noscript>
@@ -345,7 +345,7 @@ document.querySelectorAll('img[data-img]').forEach(function (i) { i.src = A[i.da
       // Le lien de l’APK n’est créé que sur Android.
       var main = APK_URL ? el('a', { 'class': 'btn', href: '#telecharger', 'data-download': 'byasa', download: '' }, ['Télécharger BYASA ', el('span', { 'aria-hidden': 'true' }, [''])])
                          : el('div', { 'class': 'soon' }, ['APK bientôt disponible']);
-      gate.append(el('div', {}, [main, el('p', { 'class': 'note' }, [APK_URL ? 'Version de démonstration · APK signé · 124 Mo' : 'Le téléchargement n’est pas encore ouvert.'])]));
+      gate.append(el('div', {}, [main, el('p', { 'class': 'note' }, [APK_URL ? 'Version de démonstration · APK signé · 57 Mo' : 'Le téléchargement n’est pas encore ouvert.'])]));
       return;
     }
     var texte = el('div', {}, [

@@ -13,7 +13,7 @@
       if (readyUrl) return;
       event.preventDefault();if(running)return;running=true;
       buttons.forEach(b => {b.setAttribute('aria-disabled','true');b.textContent='Préparation de l’APK…';});
-      progress.hidden=false;status.textContent='Gardez cette page ouverte pendant la préparation (124 Mo).';
+      progress.hidden=false;status.textContent='Gardez cette page ouverte pendant la préparation (57 Mo).';
       try {
         const response=await fetch('download-manifest.json');if(!response.ok)throw Error('Manifest');
         const manifest=await response.json();const chunks=[];let loaded=0;
