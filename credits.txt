@@ -1,0 +1,8 @@
+BYASA — Screenshots: application BYASA, captures de démonstration.
+Photographies de pneus : actifs photographiques déjà utilisés dans le projet BYASA (onboarding).
+Photo roue montée : jeu de test externe BYASA, EXT02.
+Les images illustrent les fonctions, sans valider les prédictions.
+Voiture : Artur Kulagin / Unsplash. Licence Unsplash. https://unsplash.com/photos/black-mercedes-benz-c-class-on-road-during-daytime-NjQmytqwDGs
+
+Aperçus de résultats : mise en page HTML BYASA, données illustratives.
+Photos des défauts : jeu externe BYASA, références détaillées dans photo-sources.txt.
